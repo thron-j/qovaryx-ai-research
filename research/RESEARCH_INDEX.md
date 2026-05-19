@@ -8,13 +8,16 @@
 
 Most frontier AI work in 2026 assumes the next leap arrives from someone else's data center. Veyrion AI is built on the opposite premise: that the binding constraint of local hardware is a design pressure, not a handicap, and that a system forced to treat its own weights, watts, and bits as scarce produces a different — and in many ways more honest — class of intelligence.
 
-The work in this repository is organized around six themes:
+The work in this repository is organized around these themes:
 
 - **Local sovereign AI** — the deployed system runs on hardware the operator owns, learns from a corpus the operator controls, and emits an audit trail the operator can read end to end. No silent dependency on a remote API.
 - **Compact cognition** — small is not the apology. Density per stored bit, routing per active parameter, and structure per training row are the units of progress.
 - **Verifier-governed inference** — the wrapper around the model is part of the architecture. Decisions are filtered, gated, and accepted by an explicit verifier shell whose behavior is measurable.
 - **Adaptive compute** — the model is allowed to think harder on the inputs that deserve it and cheaper on the inputs that do not. Compute is a budget, not a constant.
 - **Execution-aware intelligence** — gross alpha is not a result. A number that does not survive realistic transaction cost, slippage, and capacity is not published as if it did.
+- **Evaluation discipline** — a checkpoint is not a result. Promotion requires fresh data, shell-relative attribution, execution-cost sensitivity, and bootstrap evidence. Most candidates fail. That is the point.
+- **Model-as-subsystem** — the model is one component, not the whole intelligence. Data contracts, verifier shells, monitors, ledgers, and execution surfaces are part of the architecture and must be measured independently.
+- **Audit moat** — every decision the system emits is replayable, inspectable, and structured enough that a third party can disagree with any step in it.
 - **Intelligence per watt** — the only honest unit of progress in a power-, memory-, and bit-constrained system.
 
 These commitments are not deployment optimizations. They are first-class architectural decisions made at the very first commit.
@@ -34,12 +37,18 @@ Each entry below is a standalone devlog. Together they form a coherent attempt t
 | 5 | [Compact Frontier Architectures](compact_frontier_architectures.md) | Storage-aware intelligence and the parameter systems of local AI |
 | 6 | [EVO20 Training Genome](evo20_training_genome.md) | Growing cognition in stages, not pouring tokens into a hole |
 | 7 | [Execution Reality Layer](execution_reality_layer.md) | Why gross alpha is fake, and what it takes to publish a number that survives contact |
+| 8 | [Evaluation Discipline](evaluation_discipline.md) | Why a checkpoint is not a result — promotion gates, fresh data, bootstrap evidence |
+| 9 | [The Audit Moat](audit_moat.md) | Why every decision the system makes has to be replayable |
+| 10 | [Time-Safe Data and Contamination-Resistant Benchmarks](time_safe_data_and_contamination_resistant_benchmarks.md) | The leakage modes that quietly break most published results, and the posture that catches them |
+| 11 | [Model-As-Subsystem](model_as_subsystem.md) | The model is one component, not the whole intelligence |
 
 Supplementary:
 
 - [TERMINOLOGY.md](../TERMINOLOGY.md) — concise definitions of the named concepts referenced across articles.
-- `audits/` — public-facing audit summaries (operational detail withheld).
-- `architecture_notes/` — short technical notes on design decisions.
+- [../RESEARCH_INDEX.md](../RESEARCH_INDEX.md) — root research entry point for GitHub readers.
+- [5070ti_training_speedup_summary.md](5070ti_training_speedup_summary.md) — public-safe internal RTX 5070 Ti training throughput summary.
+- [architecture_notes/](architecture_notes/) — short, dated technical notes on design decisions.
+- [audits/](audits/) — public-facing audit summaries (operational detail withheld).
 
 ---
 

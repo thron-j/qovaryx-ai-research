@@ -5,6 +5,7 @@ This repository is the public research surface of **Veyrion AI**: an ongoing eff
 ## Start here
 
 - **[research/RESEARCH_INDEX.md](research/RESEARCH_INDEX.md)** — philosophy, full devlog article list, and a note on what is intentionally withheld.
+- **[RESEARCH_INDEX.md](RESEARCH_INDEX.md)** - root map for GitHub readers.
 - **[TERMINOLOGY.md](TERMINOLOGY.md)** — concise definitions of the named concepts referenced across the devlog.
 
 ## What this repository is
