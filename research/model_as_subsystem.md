@@ -73,4 +73,4 @@ Stop asking "how good is the model." Start asking "how good is the system the mo
 
 *Implementation details and certain training procedures are intentionally withheld.*
 
-*Part 11 of an ongoing Veyrion AI devlog series. The specific surrounding components, their internal logic, and the way they compose are intentionally not described.*
+*Part 11 of an ongoing Qovaryx AI devlog series. The specific surrounding components, their internal logic, and the way they compose are intentionally not described.*

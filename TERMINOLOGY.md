@@ -1,6 +1,6 @@
-# Veyrion AI - Terminology
+# Qovaryx AI - Terminology
 
-Concise definitions of the named concepts referenced across the Veyrion AI research devlog. Each term is internal vocabulary developed inside the Bleeding Edge research repository; the framing is publishable, the implementations are not.
+Concise definitions of the named concepts referenced across the Qovaryx AI research devlog. Each term is internal vocabulary developed inside the Bleeding Edge research repository; the framing is publishable, the implementations are not.
 
 For the full devlog series, see [research/RESEARCH_INDEX.md](research/RESEARCH_INDEX.md).
 

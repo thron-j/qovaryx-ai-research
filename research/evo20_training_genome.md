@@ -112,4 +112,4 @@ For now: stop pouring tokens. Grow your model. Name every phase. Let verifiers g
 
 *Implementation details and certain training procedures are intentionally withheld.*
 
-*Part 6 of an ongoing Veyrion AI devlog series. Mixing ratios, phase budgets, and verifier internals are intentionally not described.*
+*Part 6 of an ongoing Qovaryx AI devlog series. Mixing ratios, phase budgets, and verifier internals are intentionally not described.*

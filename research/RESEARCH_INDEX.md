@@ -1,12 +1,12 @@
-# Veyrion AI — Research Index
+# Qovaryx AI — Research Index
 
-*Bleeding Edge is the active research repository for Veyrion AI: a frontier-grade decision system built on consumer hardware, under the discipline of local sovereignty, compact cognition, and execution-aware evaluation.*
+*Bleeding Edge is the active research repository for Qovaryx AI: a frontier-grade decision system built on consumer hardware, under the discipline of local sovereignty, compact cognition, and execution-aware evaluation.*
 
 ---
 
 ## Philosophy
 
-Most frontier AI work in 2026 assumes the next leap arrives from someone else's data center. Veyrion AI is built on the opposite premise: that the binding constraint of local hardware is a design pressure, not a handicap, and that a system forced to treat its own weights, watts, and bits as scarce produces a different — and in many ways more honest — class of intelligence.
+Most frontier AI work in 2026 assumes the next leap arrives from someone else's data center. Qovaryx AI is built on the opposite premise: that the binding constraint of local hardware is a design pressure, not a handicap, and that a system forced to treat its own weights, watts, and bits as scarce produces a different — and in many ways more honest — class of intelligence.
 
 The work in this repository is organized around these themes:
 
@@ -70,4 +70,4 @@ Earlier audit material, including operational logs and decision records, lives i
 
 ---
 
-*Veyrion AI is an ongoing research effort. The work is in motion. The claims are provisional. The constraint is the point.*
+*Qovaryx AI is an ongoing research effort. The work is in motion. The claims are provisional. The constraint is the point.*

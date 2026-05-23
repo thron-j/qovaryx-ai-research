@@ -77,4 +77,4 @@ None of this is solved. All of it is in motion. We are publishing these notes be
 
 *Implementation details and certain training procedures are intentionally withheld.*
 
-*Part 1 of an ongoing Veyrion AI devlog series. The work is in progress and the claims are provisional. Follow along.*
+*Part 1 of an ongoing Qovaryx AI devlog series. The work is in progress and the claims are provisional. Follow along.*

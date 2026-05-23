@@ -95,4 +95,4 @@ For now: count your stored bits. Make them work harder. The future of local AI i
 
 *Implementation details and certain training procedures are intentionally withheld.*
 
-*Part 5 of an ongoing Veyrion AI devlog series. Routing implementations and gating thresholds are intentionally not described.*
+*Part 5 of an ongoing Qovaryx AI devlog series. Routing implementations and gating thresholds are intentionally not described.*

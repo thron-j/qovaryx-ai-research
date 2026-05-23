@@ -1,6 +1,6 @@
-# Veyrion AI — Architecture Notes
+# Qovaryx AI — Architecture Notes
 
-Short technical notes on design decisions made inside the [Veyrion AI research](../RESEARCH_INDEX.md) program.
+Short technical notes on design decisions made inside the [Qovaryx AI research](../RESEARCH_INDEX.md) program.
 
 ## What lives here
 

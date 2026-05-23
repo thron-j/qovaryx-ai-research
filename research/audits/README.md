@@ -1,6 +1,6 @@
-# Veyrion AI — Public Audit Summaries
+# Qovaryx AI — Public Audit Summaries
 
-This directory holds the public-facing audit summaries that accompany the [Veyrion AI research devlog](../RESEARCH_INDEX.md).
+This directory holds the public-facing audit summaries that accompany the [Qovaryx AI research devlog](../RESEARCH_INDEX.md).
 
 ## What lives here
 

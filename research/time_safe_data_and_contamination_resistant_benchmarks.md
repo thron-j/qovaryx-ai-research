@@ -81,4 +81,4 @@ Treat your own data pipeline as hostile. Assume every feature is leaking until p
 
 *Implementation details and certain training procedures are intentionally withheld.*
 
-*Part 10 of an ongoing Veyrion AI devlog series. The specific leak-detection harnesses, data lineage policies, and test-set custody procedures are intentionally not described.*
+*Part 10 of an ongoing Qovaryx AI devlog series. The specific leak-detection harnesses, data lineage policies, and test-set custody procedures are intentionally not described.*

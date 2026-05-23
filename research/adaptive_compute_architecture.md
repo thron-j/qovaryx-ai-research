@@ -85,4 +85,4 @@ For now: stop spending equal compute on every input. Most of your tokens do not 
 
 *Implementation details and certain training procedures are intentionally withheld.*
 
-*Part 4 of an ongoing Veyrion AI devlog series. Routing logic and termination criteria are intentionally not described.*
+*Part 4 of an ongoing Qovaryx AI devlog series. Routing logic and termination criteria are intentionally not described.*

@@ -1,6 +1,6 @@
 Attribution 4.0 International (CC BY 4.0)
 
-Copyright (c) 2026 Thomas Jarvis / Veyrion AI
+Copyright (c) 2026 Thomas Jarvis / Qovaryx AI
 
 The prose, devlog articles, terminology definitions, and architecture notes in
 this repository are licensed under the Creative Commons Attribution 4.0
@@ -16,7 +16,7 @@ You are free to:
 
 Under the following terms:
 
-  * Attribution — You must give appropriate credit to "Veyrion AI / Bleeding
+  * Attribution — You must give appropriate credit to "Qovaryx AI / Bleeding
     Edge" (and a link back to this repository), provide a link to the license,
     and indicate if changes were made. You may do so in any reasonable manner,
     but not in any way that suggests the licensor endorses you or your use.
@@ -37,7 +37,7 @@ license to:
     verifier internals, or operational thresholds referenced (but
     intentionally withheld) in this material.
   * Any trademarks, service marks, or trade names — including the name
-    "Veyrion AI" — except as required for the attribution above.
+    "Qovaryx AI" — except as required for the attribution above.
 
 The implementation surface remains the sole property of the copyright holder
 and is not released under any license.

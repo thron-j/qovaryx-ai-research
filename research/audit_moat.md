@@ -64,4 +64,4 @@ If you are building a decision system whose outputs will be acted on, start the 
 
 *Implementation details and certain training procedures are intentionally withheld.*
 
-*Part 9 of an ongoing Veyrion AI devlog series. The audit schema, the field-level structure, and the specific evidence pointers it carries are intentionally not described.*
+*Part 9 of an ongoing Qovaryx AI devlog series. The audit schema, the field-level structure, and the specific evidence pointers it carries are intentionally not described.*

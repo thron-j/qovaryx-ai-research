@@ -1,18 +1,18 @@
-# Veyrion AI — Public Research & Devlog
+# Qovaryx AI — Public Research & Devlog
 
-This repository is the public research surface of **Veyrion AI**: an ongoing effort to build a frontier-grade decision system on consumer hardware, under the discipline of local sovereignty, compact cognition, and execution-aware evaluation.
+This repository is the public research surface of **Qovaryx AI**: an ongoing effort to build a frontier-grade decision system on consumer hardware, under the discipline of local sovereignty, compact cognition, and execution-aware evaluation.
 
 ---
 
-## 🧠 Build on Veyrion — random-init compact bases now public
+## 🧠 Build on Qovaryx — random-init compact bases now public
 
-The **trainable substrate** for the Veyrion thesis is published on Hugging Face under Apache-2.0. These are random-init checkpoints — bring your own corpus, train on your own consumer GPU.
+The **trainable substrate** for the Qovaryx thesis is published on Hugging Face under Apache-2.0. These are random-init checkpoints — bring your own corpus, train on your own consumer GPU.
 
 | Repo | Params | Fits in VRAM | Use case |
 |---|---:|---:|---|
-| **[tjarvis91/veyrion-50m-scratch-base](https://huggingface.co/tjarvis91/veyrion-50m-scratch-base)** | ~47M | <1 GB train / <0.5 GB inference | Architecture probe, CPU smoke, edge experiments |
-| **[tjarvis91/veyrion-350m-scratch-base](https://huggingface.co/tjarvis91/veyrion-350m-scratch-base)** | ~352M | ~3 GB train / ~1.5 GB inference | Serious solo training, 12 GB cards |
-| _Veyrion 1B — coming soon_ | ~1.05B | ~12 GB train / ~3 GB inference | 16 GB consumer card target |
+| **[tjarvis91/qovaryx-50m-scratch-base](https://huggingface.co/tjarvis91/qovaryx-50m-scratch-base)** | ~47M | <1 GB train / <0.5 GB inference | Architecture probe, CPU smoke, edge experiments |
+| **[tjarvis91/qovaryx-350m-scratch-base](https://huggingface.co/tjarvis91/qovaryx-350m-scratch-base)** | ~352M | ~3 GB train / ~1.5 GB inference | Serious solo training, 12 GB cards |
+| _Qovaryx 1B — coming soon_ | ~1.05B | ~12 GB train / ~3 GB inference | 16 GB consumer card target |
 
 Each repo ships: HF-compatible config, the architecture source, a custom 20,242-vocab BPE tokenizer, a nanoGPT-style quickstart trainer, and a model card with full training recipes. Load with `AutoModelForCausalLM.from_pretrained(..., trust_remote_code=True)`.
 
@@ -20,9 +20,9 @@ Each repo ships: HF-compatible config, the architecture source, a custom 20,242-
 
 ## Compact AI is not small AI
 
-Frontier-scale models ask *how do we build the biggest intelligence possible?* Veyrion asks the inverse: *how much disciplined intelligence can we extract per parameter, per watt, per GPU?*
+Frontier-scale models ask *how do we build the biggest intelligence possible?* Qovaryx asks the inverse: *how much disciplined intelligence can we extract per parameter, per watt, per GPU?*
 
-| Dimension | Frontier closed (GPT-5, Claude, Gemini) | Frontier open (DeepSeek, Llama, Mistral, Qwen) | **Veyrion** |
+| Dimension | Frontier closed (GPT-5, Claude, Gemini) | Frontier open (DeepSeek, Llama, Mistral, Qwen) | **Qovaryx** |
 |---|---|---|---|
 | **Primary philosophy** | Maximum general intelligence | Open-weight general foundation | Behavioral compression + corrective intelligence |
 | **Infrastructure** | Multi-datacenter clusters | Multi-GPU enterprise / cloud | ✅ **Single consumer GPU** (RTX 4080 / 4090 / 5070 Ti / 5080 / 5090) |
@@ -38,9 +38,9 @@ Frontier-scale models ask *how do we build the biggest intelligence possible?* V
 | **Training tokenizer** | Provider-controlled | Provider-controlled | ✅ **You bundle it** (20,242-vocab BPE shipped; replaceable) |
 | **Vision input** | Provider plugin | Provider plugin | ✅ **Optional raw-pixel chart-patch encoder** — switchable per-row at train time |
 
-✅ = something Veyrion provides out of the box on the scratch-base release.
+✅ = something Qovaryx provides out of the box on the scratch-base release.
 
-This is not a claim that Veyrion beats GPT-5 on MMLU — it will not. **It is a claim that the right shape of small can do real work where the right shape of huge is unavailable, unaffordable, or unowned.**
+This is not a claim that Qovaryx beats GPT-5 on MMLU — it will not. **It is a claim that the right shape of small can do real work where the right shape of huge is unavailable, unaffordable, or unowned.**
 
 ### One RTX 5070 Ti. No datacenter. No investors. Built from scratch.
 
@@ -54,7 +54,7 @@ This is not a claim that Veyrion beats GPT-5 on MMLU — it will not. **It is a 
 
 ## What this repository is
 
-Veyrion AI is an active frontier / local-AI research project. The devlog series covers:
+Qovaryx AI is an active frontier / local-AI research project. The devlog series covers:
 
 - **Local sovereign AI** — systems that run on hardware the operator owns, on a corpus the operator controls, with an audit trail the operator can read end to end.
 - **Compact cognition** — density per stored bit, routing per active parameter, structure per training row as the units of progress.
@@ -77,8 +77,8 @@ New entries are added as the work warrants. Previously published entries may be 
 
 ## License
 
-Prose in this repository is released under [CC BY 4.0](LICENSE). You may quote and reference with attribution to *Veyrion AI / Bleeding Edge*. The underlying implementation, training corpora, and operational artifacts are not licensed for any use. The HF scratch-base checkpoints linked above are released under Apache-2.0 on Hugging Face.
+Prose in this repository is released under [CC BY 4.0](LICENSE). You may quote and reference with attribution to *Qovaryx AI / Bleeding Edge*. The underlying implementation, training corpora, and operational artifacts are not licensed for any use. The HF scratch-base checkpoints linked above are released under Apache-2.0 on Hugging Face.
 
 ---
 
-*Veyrion AI is an ongoing research effort. The work is in motion. The claims are provisional. The constraint is the point.*
+*Qovaryx AI is an ongoing research effort. The work is in motion. The claims are provisional. The constraint is the point.*

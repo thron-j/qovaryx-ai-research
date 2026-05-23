@@ -1,6 +1,6 @@
 # Bleeding Edge Research Index
 
-This is the root entry point for the Veyrion AI / Bleeding Edge public research canon.
+This is the root entry point for the Qovaryx AI / Bleeding Edge public research canon.
 
 - [research/RESEARCH_INDEX.md](research/RESEARCH_INDEX.md) - public devlog index and publication boundary.
 - [TERMINOLOGY.md](TERMINOLOGY.md) - definitions for the main research vocabulary.

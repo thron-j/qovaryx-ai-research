@@ -71,4 +71,4 @@ For now: build the wrapper. Measure the wrapper. If the wrapper is the moat, do 
 
 *Implementation details and certain training procedures are intentionally withheld.*
 
-*Part 3 of an ongoing Veyrion AI devlog series. Internal shell logic is deliberately not described. The reframing is the publishable result.*
+*Part 3 of an ongoing Qovaryx AI devlog series. Internal shell logic is deliberately not described. The reframing is the publishable result.*

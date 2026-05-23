@@ -80,4 +80,4 @@ Until then: the rule is simple. Compress the law. Train it first. Make every row
 
 *Implementation details and certain training procedures are intentionally withheld.*
 
-*Part 2 of an ongoing Veyrion AI devlog series. The work is in progress and the claims are provisional.*
+*Part 2 of an ongoing Qovaryx AI devlog series. The work is in progress and the claims are provisional.*

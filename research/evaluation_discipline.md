@@ -94,4 +94,4 @@ If you are building a system whose decisions have real-world consequences, the c
 
 *Implementation details and certain training procedures are intentionally withheld.*
 
-*Part 8 of an ongoing Veyrion AI devlog series. Specific gating thresholds, audit schemas, and verifier internals are intentionally not described.*
+*Part 8 of an ongoing Qovaryx AI devlog series. Specific gating thresholds, audit schemas, and verifier internals are intentionally not described.*

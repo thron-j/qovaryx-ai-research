@@ -98,4 +98,4 @@ Thanks for reading.
 
 *Implementation details and certain training procedures are intentionally withheld.*
 
-*Part 7 of an ongoing Veyrion AI devlog series. The work is in progress, the results are provisional, and the failures are part of the record.*
+*Part 7 of an ongoing Qovaryx AI devlog series. The work is in progress, the results are provisional, and the failures are part of the record.*

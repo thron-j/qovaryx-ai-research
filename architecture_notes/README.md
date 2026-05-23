@@ -1,6 +1,6 @@
 # Architecture Notes
 
-Public-safe architecture notes for Bleeding Edge / Veyrion AI.
+Public-safe architecture notes for Bleeding Edge / Qovaryx AI.
 
 These notes describe the system shape without exposing exact shell logic, routing thresholds, weighting formulas, curriculum ratios, private dataset paths, or live training internals.
 

@@ -1,12 +1,12 @@
 # Audit — Initial Public Publication (v1.0.0)
 
 **Date:** 2026-05-19
-**Release tag:** [`v1.0.0`](https://github.com/thron-j/veyrion-ai-research/releases/tag/v1.0.0)
+**Release tag:** [`v1.0.0`](https://github.com/thron-j/qovaryx-ai-research/releases/tag/v1.0.0)
 **Status:** published
 
 ## Claim
 
-The Veyrion AI research program — built inside the Bleeding Edge repository — establishes a public, timestamped, attributable record of its named framings, terminology, and architectural posture as of 2026-05-19. The initial publication contains:
+The Qovaryx AI research program — built inside the Bleeding Edge repository — establishes a public, timestamped, attributable record of its named framings, terminology, and architectural posture as of 2026-05-19. The initial publication contains:
 
 - A 7-article devlog series covering local sovereign AI, compact cognition, verifier-governed inference, adaptive compute, execution-aware intelligence, and intelligence per watt.
 - A research index defining the philosophy and the withholding boundary.
