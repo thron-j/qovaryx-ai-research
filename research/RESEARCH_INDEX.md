@@ -41,6 +41,7 @@ Each entry below is a standalone devlog. Together they form a coherent attempt t
 | 9 | [The Audit Moat](audit_moat.md) | Why every decision the system makes has to be replayable |
 | 10 | [Time-Safe Data and Contamination-Resistant Benchmarks](time_safe_data_and_contamination_resistant_benchmarks.md) | The leakage modes that quietly break most published results, and the posture that catches them |
 | 11 | [Model-As-Subsystem](model_as_subsystem.md) | The model is one component, not the whole intelligence |
+| 12 | [The First Cluster Shell — Notes From A Live Run](cluster_shell_first_run.md) | Committee of compact specialists under a deterministic shell — written during the run |
 
 Supplementary:
 
