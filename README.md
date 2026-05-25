@@ -12,7 +12,7 @@ The **trainable substrate** for the Qovaryx thesis is published on Hugging Face 
 |---|---:|---:|---|
 | **[tjarvis91/qovaryx-50m-scratch-base](https://huggingface.co/tjarvis91/qovaryx-50m-scratch-base)** | ~47M | <1 GB train / <0.5 GB inference | Architecture probe, CPU smoke, edge experiments |
 | **[tjarvis91/qovaryx-350m-scratch-base](https://huggingface.co/tjarvis91/qovaryx-350m-scratch-base)** | ~352M | ~3 GB train / ~1.5 GB inference | Serious solo training, 12 GB cards |
-| _Qovaryx 1B — coming soon_ | ~1.05B | ~12 GB train / ~3 GB inference | 16 GB consumer card target |
+| **[tjarvis91/qovaryx-1b-scratch-base](https://huggingface.co/tjarvis91/qovaryx-1b-scratch-base)** | ~1.05B | ~12 GB train / ~3 GB inference | 16 GB consumer card target |
 
 Each repo ships: HF-compatible config, the architecture source, a custom 20,242-vocab BPE tokenizer, a nanoGPT-style quickstart trainer, and a model card with full training recipes. Load with `AutoModelForCausalLM.from_pretrained(..., trust_remote_code=True)`.
 
@@ -74,6 +74,10 @@ The published surface is intended to establish timestamped research attribution 
 ## Cadence
 
 New entries are added as the work warrants. Previously published entries may be revised when their claims are sharpened or falsified; revisions are dated.
+
+## Support the work
+
+If this research is useful to you and you want to support the next training run: **[ko-fi.com/tjarvis91](https://ko-fi.com/tjarvis91)** -- never gated, never required.
 
 ## License
 
