@@ -43,6 +43,7 @@ Each entry below is a standalone devlog. Together they form a coherent attempt t
 | 11 | [Model-As-Subsystem](model_as_subsystem.md) | The model is one component, not the whole intelligence |
 | 12 | [The First Cluster Shell — Notes From A Live Run](cluster_shell_first_run.md) | Committee of compact specialists under a deterministic shell — written during the run |
 | 13 | [When The Proxy Breaks](when_the_proxy_breaks.md) | The cluster trained cleanly and failed at the realistic eval gate — why, and what we changed |
+| 14 | [Cluster Shell V4 — A Live Diagnostic Journal](cluster_shell_v4_diagnostic.md) | Three specialists passed and two stalled — the hypotheses, the experiment queue, the falsifiability gate kept honest |
 
 Supplementary:
 
