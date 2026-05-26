@@ -1,3 +1,8 @@
+<!-- discord-banner -->
+> ### 💬 Join the community
+> **Discord:** https://discord.gg/PtuHZDv5ju — builders training their own trading/finance models. Engineering, no signals. Get install help, share work, follow the Qovaryx research devlog.
+<!-- /discord-banner -->
+
 # Qovaryx AI — Public Research & Devlog
 
 This repository is the public research surface of **Qovaryx AI**: an ongoing effort to build a frontier-grade decision system on consumer hardware, under the discipline of local sovereignty, compact cognition, and execution-aware evaluation.
