@@ -36,6 +36,7 @@ Each entry below is a standalone devlog. Together they form a coherent attempt t
 | 7 | [Execution Reality Layer](execution_reality_layer.md) | Why gross alpha is fake, and what it takes to publish a number that survives contact |
 | 8 | [The First Cluster Shell — Notes From A Live Run](cluster_shell_first_run.md) | What was on the GPU when the first cluster started training |
 | 9 | [Honest Specialists, Dishonest Holdouts](honest_specialists_dishonest_holdouts.md) | Three families of eval-surface failure caught by the gate; why the data and the split are usually the bug |
+| 10 | [Sovereign Compact Cognition, Deployed](sovereign_compact_cognition_deployed.md) | What deployment looks like when a sovereign-trained compact specialist serves a real community on free CPU compute, end-to-end |
 
 Supplementary:
 
