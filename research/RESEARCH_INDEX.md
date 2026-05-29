@@ -37,6 +37,7 @@ Each entry below is a standalone devlog. Together they form a coherent attempt t
 | 8 | [The First Cluster Shell — Notes From A Live Run](cluster_shell_first_run.md) | What was on the GPU when the first cluster started training |
 | 9 | [Honest Specialists, Dishonest Holdouts](honest_specialists_dishonest_holdouts.md) | Three families of eval-surface failure caught by the gate; why the data and the split are usually the bug |
 | 10 | [The Cluster Passes Its Own Gate](cluster_shell_full_cluster_passes.md) | Timestamped milestone: every designed specialist clears the multi-part promotion gate; full cluster routes end-to-end |
+| 11 | [The Compact Cluster Beats The Flagship](the_compact_cluster_beats_the_flagship.md) | Timestamped crossing: the compact wrapper meets-or-exceeds the 9B reference model on every cell of the shared internal scoreboard, at both point estimate and 95% bootstrap CI lower bound |
 
 Supplementary:
 
