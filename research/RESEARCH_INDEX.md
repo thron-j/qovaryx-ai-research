@@ -38,6 +38,7 @@ Each entry below is a standalone devlog. Together they form a coherent attempt t
 | 9 | [Honest Specialists, Dishonest Holdouts](honest_specialists_dishonest_holdouts.md) | Three families of eval-surface failure caught by the gate; why the data and the split are usually the bug |
 | 10 | [The Cluster Passes Its Own Gate](cluster_shell_full_cluster_passes.md) | Timestamped milestone: every designed specialist clears the multi-part promotion gate; full cluster routes end-to-end |
 | 11 | [The Compact Cluster Beats The Flagship](the_compact_cluster_beats_the_flagship.md) | Timestamped crossing: the compact wrapper meets-or-exceeds the 9B reference model on every cell of the shared internal scoreboard, at both point estimate and 95% bootstrap CI lower bound |
+| 12 | [Eight Sovereign Specialists At 100%](eight_sovereign_specialists_at_100_2026_06_02.md) | 2026-06-02 release: 8 sovereign 50M specialists, FFT on our scratch base (no SmolLM2/Qwen/Llama), each at 100% mean accuracy + CI 1.000 on its holdout; all live on Hugging Face |
 
 Supplementary:
 
