@@ -39,6 +39,8 @@ Each entry below is a standalone devlog. Together they form a coherent attempt t
 | 10 | [The Cluster Passes Its Own Gate](cluster_shell_full_cluster_passes.md) | Timestamped milestone: every designed specialist clears the multi-part promotion gate; full cluster routes end-to-end |
 | 11 | [The Compact Cluster Beats The Flagship](the_compact_cluster_beats_the_flagship.md) | Timestamped crossing: the compact wrapper meets-or-exceeds the 9B reference model on every cell of the shared internal scoreboard, at both point estimate and 95% bootstrap CI lower bound |
 | 12 | [Eight Sovereign Specialists At 100%](eight_sovereign_specialists_at_100_2026_06_02.md) | 2026-06-02 release: 8 sovereign 50M specialists, FFT on our scratch base (no SmolLM2/Qwen/Llama), each at 100% mean accuracy + CI 1.000 on its holdout; all live on Hugging Face |
+| 13 | [Head Architecture Advances — Qovaryx 3.0](head_architecture_advances_20260720.md) | 2026-07-20 milestone: four-tier execution-authority taxonomy; batch-graded hypothesis funnel; the rehab queue and retirement discipline; the wiring around the heads |
+| 14 | [The Data Moat](the_data_moat_20260720.md) | 2026-07-20 milestone: the corpora that sit behind the specialist cluster — multi-decade equity, real options-chain snapshots, app-faithful PnL labels, synthetic bridges, leakage-scrubbing discipline |
 
 Supplementary:
 
