@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Please use this citation when referencing the material in this repository.
+title: Qovaryx AI Research
+authors:
+- family-names: Jarvis
+  given-names: Thomas D.
+  affiliation: JE Horizon LLC
+  website: https://jehorizon.com
+repository-code: https://github.com/thron-j/qovaryx-ai-research
+url: https://github.com/thron-j/qovaryx-ai-research
+license: CC-BY-4.0

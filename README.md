@@ -91,3 +91,21 @@ Prose in this repository is released under [CC BY 4.0](LICENSE). You may quote a
 ---
 
 *Qovaryx AI is an ongoing research effort. The work is in motion. The claims are provisional. The constraint is the point.*
+
+## Attribution
+
+Credit for the original research prose.
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+Please retain the Qovaryx AI / Bleeding Edge credit described above.
+
+```bibtex
+@misc{jarvis2026qovaryxairesearch,
+  author = {Jarvis, Thomas D.},
+  title = {Qovaryx AI Research},
+  year = {2026},
+  url = {https://github.com/thron-j/qovaryx-ai-research},
+  note = {Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)}
+}
+```
