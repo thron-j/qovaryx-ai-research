@@ -1,6 +1,6 @@
 <!-- discord-banner -->
 > ### 💬 Join the community
-> **Discord:** https://discord.gg/PtuHZDv5ju — builders training their own trading/finance models. Engineering, no signals. Get install help, share work, follow the Qovaryx research devlog.
+> **Discord:** [Join the JE Horizon Discord][je-horizon-discord] — builders training their own trading/finance models. Engineering, no signals. Get install help, share work, follow the Qovaryx research devlog.
 <!-- /discord-banner -->
 
 # Qovaryx AI — Public Research & Devlog
@@ -109,3 +109,7 @@ Please retain the Qovaryx AI / Bleeding Edge credit described above.
   note = {Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)}
 }
 ```
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju
